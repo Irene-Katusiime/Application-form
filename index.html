@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Admission form</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="./index.css" />
+    <link rel="stylesheet" href="./index.js" />
+  </head>
+  <style>
+    .two {
+      /* width: 50px; */
+      padding-bottom: 10px;
+    }
+    button {
+      width: 500px;
+      padding: 5px;
+      background-color: darkblue;
+    }
+    .tree {
+      text-align: center;
+      /* background-color: black; */
+    }
+    .container {
+      /* padding:10px; */
+      border: 1px solid black;
+      /* height: 270vh; */
+      margin: 10px;
+      padding-bottom: 10px;
+      padding: 20px;
+      background-color: blanchedalmond;
+    }
+  </style>
+  <body>
+    <div class="container">
+      <!--section 1-->
+      <h1 class="tree">Admission Application</h1>
+      <p class="tree">
+        Please fill out all the required fields to complete your application
+      </p>
+      <h3>Personal Information</h3>
+
+      <form class="row g-3">
+        <div class="col-md-6">
+          <label for="inputFirst Name4" class="form-label"
+            ><b>First Name</b></label
+          >
+          <input
+            type="firstname"
+            class="form-control"
+            id="inputfirstname4"
+            placeholder="Rodney"
+          />
+        </div>
+        <div class="col-md-6">
+          <label for="inputLast Name4" class="form-label"
+            ><b>Last Name</b></label
+          >
+          <input
+            type="lastname"
+            class="form-control"
+            id="inputlastname4"
+            placeholder="Katusiime"
+          />
+        </div>
+
+        <div class="col-md-6">
+          <label for="inputdate of birth4" class="form-label"
+            ><b>Date of Birth</b></label
+          >
+          <input type="date" class="form-control" id="inputDate of Birth4" />
+        </div>
+
+        <div class="col-md-6">
+          <label for="inputgender" class="form-label"><b>Gender</b></label>
+          <select id="inputgender" class="form-select">
+            <option selected>Choose...</option>
+            <option>Female</option>
+            <option>Male</option>
+            <option>Other</option>
+          </select>
+        </div>
+        
+        <!--section 2-->
+        <h3>Contact Information</h3>
+        <div class="col-md-6">
+          <label for="inputemail4" class="form-label"><b>Email</b></label>
+          <input
+            type="email"
+            class="form-control"
+            id="inputemail4"
+            placeholder="irene@example.com"
+          />
+        </div>
+        <div class="col-md-6">
+          <label for="inputphone number4" class="form-label"
+            ><b>Phone Number</b></label
+          >
+          <input
+            type="phone number"
+            class="form-control"
+            id="inputphone number4"
+            placeholder="07xxxxxxxx"
+          />
+        </div>
+
+        <div class="col-md-6">
+          <label for="inputcountry4" class="form-label"><b>Country</b></label>
+          <input
+            type="country"
+            class="form-control"
+            id="inputcountry4"
+            placeholder="Uganda"
+          />
+        </div>
+        <div class="col-md-6">
+          <label for="inputCity4" class="form-label"><b>City</b></label>
+          <input
+            type="city"
+            class="form-control"
+            id="inputcity4"
+            placeholder="Kampala"
+          />
+        </div>
+
+        <!--section 3-->
+        <h3>Educational Background</h3>
+        <div class="col-md-6">
+          <label for="inputhigh school name4" class="form-label"
+            ><b>High school name</b></label
+          >
+          <input
+            type="high school name"
+            class="form-control"
+            id="inputhigh school name4"
+            placeholder="Seeta High School"
+          />
+        </div>
+        <div class="col-md-6">
+          <label for="inputyear completed4" class="form-label"
+            ><b>Year completed</b></label
+          >
+          <input
+            type="year completed"
+            class="form-control"
+            id="inputyear completed4"
+            placeholder="2024"
+          />
+        </div>
+
+        <div class="col-md-6">
+          <label for="inputpoints4" class="form-label"><b>Points</b></label>
+          <input
+            type="number"
+            class="form-control"
+            id="inputpoints4"
+            placeholder="20"
+          />
+        </div>
+
+        <!--section 4-->
+        <h3>Program selection</h3>
+        <div class="col-md-6">
+          <label for="inputdesired program" class="form-label"
+            ><b>Desired program</b></label
+          >
+          <select id="inputdesired program" class="form-select">
+            <option selected>Select a program</option>
+            <option>Computer Science</option>
+            <option>Engineering</option>
+            <option>Business Administration</option>
+            <option>Medicine</option>
+            <option>Law</option>
+            <option>Natural Sciences</option>
+            <option>Journalism</option>
+          </select>
+        </div>
+
+        <div class="col-md-6">
+          <label for="inputintended start semester" class="form-label"
+            ><b>Intended start semester</b></label
+          >
+          <select id="inputintended start semester" class="form-select">
+            <option selected>Select semester</option>
+            <option>First</option>
+            <option>Second</option>
+            <option>Third</option>
+          </select>
+        </div>
+        <div class="mb-3">
+          <label for="personal statement1" class="form-label"
+            ><b>Personal statement</b></label
+          >
+          <textarea
+            class="form-control"
+            id="personal statement1"
+            rows="3"
+            placeholder="Tell us about yourself, your interests, and why you want to join our university."
+          ></textarea>
+        </div>
+
+        <!--section 5-->
+        <h3>Emergency contact</h3>
+        <div class="col-md-6">
+          <label for="inputemergency contact name4" class="form-label"
+            ><b>Emergency contact name</b></label
+          >
+          <input
+            type="emergency contact name"
+            class="form-control"
+            id="inputemergency contact name4"
+            placeholder="Ssenono Vicent"
+          />
+        </div>
+        <div class="col-md-6">
+          <label for="inputemergency contact4" class="form-label"
+            ><b>Emergency contact</b></label
+          >
+          <input
+            type="emergency contact"
+            class="form-control"
+            id="inputemergency contact4"
+            placeholder="07xxxxxxxx"
+          />
+        </div>
+
+        <section class="two">
+          <button style="margin-left: 300px"><b>Submit form</b></button>
+        </section>
+
+        <!-- <script
+          src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
+          integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
+          crossorigin="anonymous"
+        ></script>
+        <script
+          src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js"
+          integrity="sha384-G/EV+4j2dNv+tEPo3++6LCgdCROaejBqfUeNjuKAiuXbjrxilcCdDz6ZAVfHWe1Y"
+          crossorigin="anonymous"
+        ></script> -->
+      </form>
+    </div>
+  </body>
+</html>
